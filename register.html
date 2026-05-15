@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"> 
+ <head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Register - Gym Website</title> 
+  <link rel="stylesheet" href="styles.css"> 
+ <style type="text/css" id="dcoder_stylesheet">
+ .form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid  #e74c3c;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #333;
+    color: #fff;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-container button:hover {
+    background-color: #c0392b;
+}</style></head> 
+ <body style="background-color: #333;"> <!-- Navbar --> <!-- Registration Form --> 
+  <div class="form-container"> 
+   <h2>Register for a Gym Membership</h2> 
+   <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="9ac3afa8-c7cb-4082-94e0-72ff866c5d66"> <label for="fullName">Full Name:</label> 
+    <input type="text" id="fullName" name="fullName" required> <label for="email">Email:</label> 
+    <input type="email" id="email" name="email" required> <label for="phone">Phone Number:</label> 
+    <input type="tel" id="phone" name="phone" required> <label for="address">Address:</label> 
+    <input type="text" id="address" name="address" required> <label for="package">Select Package:</label> <select id="package" name="package" required> <option value="basic">Basic - $30/month</option> <option value="premium">Premium - $50/month</option> <option value="elite">Elite - $80/month</option> </select> <label for="startDate">Preferred Start Date:</label> 
+    <input type="date" id="startDate" name="startDate" required> <label for="message">Additional Information:</label> <textarea id="message" name="message" rows="4"></textarea> <button type="submit">Submit Registration</button> 
+   </form> 
+  </div> 
+ 
+<!-- Static App Form Collection Script -->
+<script src="https://static.app/js/static-forms.js" type="text/javascript"></script>
+
+<script src="https://static.app/js/static.js" type="text/javascript"></script>
+</body></html>
